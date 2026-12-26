@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -48 -32 48 48
+WINDOW 0 -78 -45 Bottom 2
+WINDOW 3 106 -68 Top 2
+SYMATTR Prefix X
+SYMATTR Value DMN6140L
+SYMATTR ModelFile C:\Users\chris\Desktop\Score Board\Simulations\DMN6140L.lib
+PIN -48 -16 LEFT 8
+PINATTR PinName 10
+PINATTR SpiceOrder 1
+PIN 0 48 VLEFT 8
+PINATTR PinName 20
+PINATTR SpiceOrder 2
+PIN 48 -16 RIGHT 8
+PINATTR PinName 30
+PINATTR SpiceOrder 3

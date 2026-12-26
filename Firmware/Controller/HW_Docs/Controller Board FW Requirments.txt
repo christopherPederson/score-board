@@ -1,0 +1,7 @@
+The controller PCB uses an esp32c5 to control 4 display pcb's uver CAN.
+
+1. Upon first bootup the controller pcb must look for a usb connection to be made. once the connection is made, wifi credentials must be setup through CLI commands. credentials must be stored in non volitile momory until overwritten
+2. the controller pcb must continually attempt to aquire a wifi connection using the given credentials
+3. once wifi is connected use the bottom and top side rgb leds to indicate the connection 
+4. when the controller is ready to beguin bottom side leds must turn a soft red color and bottom leds to a soft white color
+5. The desired state of each display board must be sent over CAN 

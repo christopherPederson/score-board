@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -48 -40 48 40
+WINDOW 0 0 -40 Bottom 2
+WINDOW 3 0 40 Top 2
+SYMATTR Prefix X
+SYMATTR Value DMP3028LFDE
+SYMATTR ModelFile C:\Users\chris\Desktop\Score Board\Simulations\DMP3028LFDE.lib
+PIN -48 -16 LEFT 8
+PINATTR PinName 10
+PINATTR SpiceOrder 1
+PIN 48 -16 RIGHT 8
+PINATTR PinName 20
+PINATTR SpiceOrder 2
+PIN 0 32 VLEFT 8
+PINATTR PinName 30
+PINATTR SpiceOrder 3
